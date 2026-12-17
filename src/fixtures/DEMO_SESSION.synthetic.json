@@ -1,0 +1,34 @@
+{
+  "DEMO_ONLY": true,
+  "WARNING": "Synthetic fixture — not child-sleep guidance or clinical decision rules",
+  "session_id": "DEMO-WF-001",
+  "person": {
+    "label": "Sample adult caregiver (fictional)",
+    "child_data_collected": false
+  },
+  "target_use_case": "Repeated physical exits after bedtime put-down, before initial sleep (illustrative only)",
+  "content_version": "UNAPPROVED_PLACEHOLDERS_v0",
+  "fit": {
+    "status": "REQUIRES_QUALIFIED_REVIEW",
+    "reason": "No approved suitability algorithm available in handoff"
+  },
+  "plan": {
+    "selected_response": "[DEMO PLACEHOLDER — insert reviewed text]",
+    "pass_state": "unused",
+    "caregiver_handoff": "[DEMO PLACEHOLDER — reviewed guidance needed]"
+  },
+  "entitlements": {
+    "core": true,
+    "kit": false,
+    "source": "STAGING_SYNTHETIC"
+  },
+  "outputs": {
+    "quick_reference": "[NON-ACTIONABLE DEMO OUTPUT]",
+    "kit_bedside_playbook": null
+  },
+  "billing": {
+    "events": [],
+    "live_payment": false
+  },
+  "release_state": "STAGING_DEMO"
+}

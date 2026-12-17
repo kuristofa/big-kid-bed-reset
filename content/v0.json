@@ -1,0 +1,333 @@
+{
+  "version": "UNAPPROVED_PLACEHOLDERS_v0",
+  "slots": [
+    {
+      "id": "fit.scope_statement",
+      "screen": "f1_a_fit_confirmation",
+      "purpose": "Definition of the exact fit (what situations this is and is not for)",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "fit.out_of_scope_conditions",
+      "screen": "f1_a_fit_confirmation",
+      "purpose": "Conditions that are out of scope / need review",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "fit.evidence_and_limits",
+      "screen": "f1_a_fit_confirmation",
+      "purpose": "Evidence and limits statement",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "start.what_happens_next",
+      "screen": "f1_b_post_purchase_start",
+      "purpose": "Orientation to the guided sequence",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "safety.applicability_questions",
+      "screen": "f1_c_safety_applicability_placeholder",
+      "purpose": "Suitability questions",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "safety.route_options",
+      "screen": "f1_c_safety_applicability_placeholder",
+      "purpose": "Proceed / route / pause rules",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "safety.stopping_criteria",
+      "screen": "f1_c_safety_applicability_placeholder",
+      "purpose": "Qualified stopping criteria",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "stop.escalation_message",
+      "screen": "f4_d_safety_escalation_placeholder",
+      "purpose": "Message shown when out of scope or paused",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "stop.referral_guidance",
+      "screen": "f4_d_safety_escalation_placeholder",
+      "purpose": "Where to seek qualified guidance",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "anchor.routine_trigger_guidance",
+      "screen": "f1_f_routine_trigger",
+      "purpose": "Routine anchor / trigger guidance",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "pass.format_guidance",
+      "screen": "f1_d_artifact_pass_setup",
+      "purpose": "Pass format guidance",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "pass.single_use_rules",
+      "screen": "f1_d_artifact_pass_setup",
+      "purpose": "Single-use pass rules and exceptions",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "pass.after_use_text",
+      "screen": "f1_d_artifact_pass_setup",
+      "purpose": "What happens after the pass is used",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "caregivers.coordination_guidance",
+      "screen": "f1_g_caregiver_coordination",
+      "purpose": "Caregiver coordination guidance",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "decision.response_options",
+      "screen": "c1_setup_decision_a_r1",
+      "purpose": "Household response options",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "decision.recommended_default",
+      "screen": "c1_setup_decision_a_r1",
+      "purpose": "Recommended starting point",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "tonight.quick_reference_response",
+      "screen": "c1_tonight_card_c_r1",
+      "purpose": "What Do I Do Now? quick reference text",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "tonight.exceptions_note",
+      "screen": "c1_tonight_card_c_r1",
+      "purpose": "Genuine-need and exception note",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "readycheck.checklist_items",
+      "screen": "f2_c_tonight_ready_setup_check",
+      "purpose": "Ready check checklist items",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "rehearsal.script_steps",
+      "screen": "f2_d_60_second_rehearsal",
+      "purpose": "60-second rehearsal sequence",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "handoff.shared_response",
+      "screen": "f2_e_caregiver_handoff",
+      "purpose": "Same-page caregiver handoff text",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "phoneaway.closing_note",
+      "screen": "f1_i_phone_away",
+      "purpose": "Closing note before putting the phone away",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "home.returning_use_note",
+      "screen": "f3_a_returning_home_2",
+      "purpose": "Returning-use note",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "review.entry_guidance",
+      "screen": "f4_a_recovery_entry",
+      "purpose": "Do I Keep Going? entry guidance",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "review.continue_review_stop_criteria",
+      "screen": "f4_a_recovery_entry",
+      "purpose": "Continue / review / out-of-scope criteria",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "review_execution.guidance",
+      "screen": "f4_b_execution_issue_review",
+      "purpose": "Guidance when the plan was not carried out as prepared",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "review_change.guidance",
+      "screen": "f4_c_plan_change_review",
+      "purpose": "Guidance when changing the plan",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "review_circumstance.guidance",
+      "screen": "new (review path: circumstance changed)",
+      "purpose": "Guidance when a meaningful circumstance has changed",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "review_late.guidance",
+      "screen": "f4_e_bedtime_already_started",
+      "purpose": "Guidance when bedtime has already started",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "checkout.refund_policy",
+      "screen": "new:checkout",
+      "purpose": "30-day refund terms (Core and Kit)",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "checkout.legal_terms",
+      "screen": "new:checkout",
+      "purpose": "Terms, privacy and legal text",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "checkout.right_fit_safeguard",
+      "screen": "new:checkout",
+      "purpose": "Right-Fit Safeguard handling text",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "decision.option_a",
+      "screen": "c1_setup_decision_a_r1",
+      "purpose": "Household response option A (approved wording)",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "decision.option_b",
+      "screen": "c1_setup_decision_a_r1",
+      "purpose": "Household response option B (approved wording)",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "decision.option_c",
+      "screen": "c1_setup_decision_a_r1",
+      "purpose": "Household response option C (approved wording)",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "start.closing_orientation",
+      "screen": "f1_b_post_purchase_start",
+      "purpose": "Closing orientation before leaving the phone",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "safety.questions_help",
+      "screen": "f1_c_safety_applicability_placeholder",
+      "purpose": "Guidance for parents with applicability questions",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "tonight.parent_care",
+      "screen": "c1_tonight_card_c_r1",
+      "purpose": "Parent-care note on the Tonight Card",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "rehearsal.step_1",
+      "screen": "f2_d_60_second_rehearsal",
+      "purpose": "Rehearsal moment 1: start of night",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "rehearsal.step_2",
+      "screen": "f2_d_60_second_rehearsal",
+      "purpose": "Rehearsal moment 2: in flight",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    },
+    {
+      "id": "handoff.sequence_steps",
+      "screen": "f2_e_caregiver_handoff",
+      "purpose": "Same-page handoff step sequence",
+      "status": "REQUIRES_CONTENT_APPROVAL",
+      "owner": "qualified reviewer",
+      "text": null
+    }
+  ]
+}

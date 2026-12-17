@@ -1,0 +1,84 @@
+@import "material-symbols/outlined.css";
+@import "@fontsource-variable/inter/wght.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #fcfaf5;
+  }
+  body {
+    @apply font-body-md text-body-md text-ink antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .pt-safe {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+  /* Visible focus for every interactive element (Stitch token: focus #FFD966) */
+  :focus-visible {
+    outline: 2px solid transparent; /* keeps a visible ring in forced-colors mode */
+    box-shadow:
+      0 0 0 2px #1d2433,
+      0 0 0 5px #ffd966,
+      0 0 0 6px #1d2433;
+  }
+  .material-symbols-outlined {
+    font-variation-settings:
+      "FILL" 0,
+      "wght" 400,
+      "GRAD" 0,
+      "opsz" 24;
+  }
+}
+
+/* Letter and A4: size auto lets the paper choice come from the print dialog / PDF options. */
+@page {
+  size: auto;
+  margin: 12mm;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  html,
+  body {
+    background: #fff !important;
+  }
+  /* Printables: black on white, unapproved slots as plain bordered boxes. */
+  .print-sheet,
+  .print-sheet * {
+    color: #000 !important;
+    background: #fff !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+  .print-sheet [data-slot-id] {
+    border: 1.5px solid #000 !important;
+    border-style: solid !important;
+  }
+  .print-fixed-header,
+  .print-fixed-footer {
+    position: fixed;
+    left: 0;
+    right: 0;
+    text-align: center;
+  }
+  .print-fixed-header {
+    top: 0;
+  }
+  .print-fixed-footer {
+    bottom: 0;
+  }
+  .print-avoid-break {
+    break-inside: avoid;
+  }
+}
